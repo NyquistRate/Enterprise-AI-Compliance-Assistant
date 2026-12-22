@@ -1,0 +1,2 @@
+SECURITY INCIDENT RESPONSE POLICY — FICTIONAL SAMPLE
+Staff must report suspected security incidents to the security team promptly. The incident response team assesses severity, contains affected systems, preserves logs and evidence, and coordinates remediation. The legal and privacy teams determine whether external notification is required under applicable rules. Incident reviews identify corrective actions.

@@ -1,0 +1,9 @@
+1. Clone or download this entire repository; do not run scripts inside a ZIP.
+2. Install Python 3.11 (https://www.python.org/downloads/) with the Python launcher.
+3. Double-click Setup_Windows.cmd. Internet is needed for dependencies. Create an admin password of at least 12 characters. Run setup only once.
+4. Double-click Start_Windows.cmd. Keep both terminal windows open.
+5. Open http://localhost:8501 and sign in as admin.
+6. Upload the two sample_data text files. First indexing downloads AI models.
+7. Ask: What controls are required for privileged access?
+8. For generated answers with Ollama or an API, follow README.md. Default mode retrieves evidence without a paid LLM.
+If setup fails, keep the error window open and share its error text.

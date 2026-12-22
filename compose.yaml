@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    environment:
+      QDRANT_URL: http://qdrant:6333
+    volumes: ["appdata:/project/data"]
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [qdrant]
+  ui:
+    build: .
+    command: ["streamlit","run","ui.py","--server.address=0.0.0.0"]
+    environment:
+      API_URL: http://api:8000
+    ports: ["127.0.0.1:8501:8501"]
+  qdrant:
+    image: qdrant/qdrant:v1.13.6
+    volumes: ["vectors:/qdrant/storage"]
+volumes:
+  appdata:
+  vectors:

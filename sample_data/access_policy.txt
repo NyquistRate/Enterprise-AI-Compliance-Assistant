@@ -1,0 +1,2 @@
+ACCESS CONTROL POLICY — FICTIONAL SAMPLE
+Privileged accounts must use multifactor authentication (MFA). Access must be granted according to least privilege and approved by an authorized owner. Privileged access is reviewed quarterly. Departing staff access must be disabled promptly. Exceptions require documented approval and an expiry date.
